@@ -42,4 +42,14 @@ PATH="$HOME/.npm/bin:$PATH"
 PATH="./node_modules/.bin:$PATH"
 ```
 3. Use ctrl+x , and yes to save and close the file
+4. Finally activate the changes by running the following command:
+```
+source ~/.bashrc
+```
 
+## Finally test that all the changes work:
+Run the following command:
+```
+vue --version
+``` 
+And there should be an output like this `@vue/cli 4.2.3`
