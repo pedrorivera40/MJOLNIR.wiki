@@ -10,7 +10,7 @@
 8. Start the proxy with the following command: "./cloud_sql_proxy -dir=/cloudsql --instances=$CLOUD_SQL_CONNECTION_NAME --credential_file=$GOOGLE_APPLICATION_CREDENTIALS"
 9. Verify that the proxy has started and is awaiting new connections.
 
-##Flask 
+## Flask 
 1. Move the .env file form the location you downloaded the files from the FLask CloudSQL Files folder to OdinAPI directory.
 2. Start Flask app with main.py after initializing the virtual environment.
 3. Test queries by sending requests using Postman.
