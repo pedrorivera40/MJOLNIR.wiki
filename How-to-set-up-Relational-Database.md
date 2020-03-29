@@ -1,4 +1,4 @@
-**_need to update with images_**
+**_will update with: images and proxy_**
 
 # Set up PostgreSQL (Ubuntu)
 Ubuntu has by default a version of PSQL, if not satisfied with that version, here’s how to set up (And recommended anyway to have the correct one)/
